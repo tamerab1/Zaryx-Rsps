@@ -13,7 +13,7 @@ netty = "4.1.117.Final"
 
 asm = "9.7.1"
 jackson = "2.18.2"
-javaparser = "3.26.3"
+javaparser = "3.28.0"
 
 runelite = "1.9.8"
 
